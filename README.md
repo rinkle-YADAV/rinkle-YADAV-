@@ -1,4 +1,4 @@
-# rinkle-YADAV-
+# rinkle-YADAV
 Data Analyst | Power BI · SQL · Python · Tableau | Turning Raw Data into Business Insights
 # Hi there, I'm Rinkle Yadav! 👋
 
